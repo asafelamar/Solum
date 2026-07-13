@@ -94,5 +94,4 @@ Rode `instalar_dependencias()` para instalar tudo de uma vez.
 
 ## Licença
 
-Código aberto — auditável por qualquer pessoa. [Defina aqui a licença
-de sua preferência, ex.: MIT.]
+Código aberto — auditável por qualquer pessoa.
