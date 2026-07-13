@@ -1,0 +1,12 @@
+set.seed(42)
+n <- 40
+area_constr <- round(rnorm(n, 90, 15))
+area_terreno <- round(area_constr * runif(n, 3, 9))
+padrao_acab <- sample(1:3, n, replace = TRUE)
+estado_cons <- sample(1:3, n, replace = TRUE)
+renda_ibge <- round(rnorm(n, 450, 60), 2)
+vu <- round(3000 + 25*area_constr + 2*area_terreno + 300*padrao_acab + 150*estado_cons + rnorm(n, 0, 400))
+desab <- rbinom(n, 1, 0.15)
+df <- data.frame(vu, area_constr, area_terreno, padrao_acab, estado_cons, renda_ibge, desab)
+write.csv(df, "dados_exemplo.csv", row.names = FALSE)
+cat("ok\n")
